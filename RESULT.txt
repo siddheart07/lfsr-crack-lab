@@ -1,0 +1,13 @@
+Lab 18 – Breaking LFSR PRNG
+
+R1 start state (12 bits): 110010100000 (0xCA0)
+R2 start state (19 bits): 0100101100001001001 (0x25849)
+Matching convention: taps 1-based from the left, LSB-first bytes, mod 255
+Candidates tested: 27,991
+Runtime: approximately 2.93 seconds
+
+Flag:
+flag{LFSRs for the win - 312}
+
+Code:
+312
